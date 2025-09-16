@@ -1,3 +1,4 @@
+This is a test update from my local machine.
 # InfluencerAffiliate — Full Starter Repo (with CI, Auth, Migrations, Affiliate Adapters)
 
 This package contains a full starter project (backend + mobile) plus:
@@ -8,3 +9,4 @@ This package contains a full starter project (backend + mobile) plus:
 - Docker Compose for local dev
 
 Unzip and follow README for local setup. Replace placeholders in `.env` files with your keys.
+
